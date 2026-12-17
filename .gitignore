@@ -1,3 +1,6 @@
 out/
 out-test/
+output/
+temp/
+error.log
 *.class
